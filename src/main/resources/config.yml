@@ -1,0 +1,7 @@
+language: fr_fr
+
+schedule:
+  - time: "12:00"
+    event: koth_main
+  - time: "18:00"
+    event: sword_main

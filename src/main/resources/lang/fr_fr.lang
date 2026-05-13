@@ -1,0 +1,55 @@
+event.announcement: "&9ᴀɴɴᴏɴᴄᴇ ᴅ'ᴇᴠᴇɴᴇᴍᴇɴᴛ\n  &fÉvénement: &e{0}\n  &fJoueurs: &d{1}/{2}"
+event.join.button: '[REJOINDRE]'
+event.join.not_running: '&c[Event] Cet événement n''est pas en cours.'
+event.join.full: '&c[Event] L''événement est complet ({0}/{1}).'
+event.join.already: '&c[Event] Vous participez déjà à cet événement.'
+event.leave: '&7[Event] Vous avez quitté l''événement.'
+event.player_join: '&6[Event] &b{0} &ea rejoint &e{1} &7({2}/{3})'
+event.stopped: '&6[Event] &e{0} &ca été arrêté par un administrateur.'
+event.result.line: '&9{0}. &f{1} &7- &9{2} {3}'
+event.result.top: '&l&9ᴛᴏᴘ 10 ᴊᴏᴜᴇᴜʀꜱ:'
+
+event.koth.unit: pts
+event.koth.join_msg: '&6[KoTH] &eSoyez le seul dans la zone pour marquer des points.'
+event.koth.actionbar: '&7Temps: &a{0} &8| &7Joueurs: &a{1} &8| &7Points: &a{2}'
+event.koth.death_penalty: '&c[KoTH] Vous perdez 10 points.'
+event.koth.result.title: '&4ᴋᴏᴛʜ ᴛᴇʀᴍɪɴᴇ'
+event.koth.result.winner: '&a{0} &fa remporté le &4KoTH &favec &a{1} &fpoints.'
+event.koth.hologram: "&9ᴋᴏᴛʜ\n\n&a1. &f{0} &7- &a{1} pts\n&a2. &f{2} &7- &a{3} pts\n&a3. &f{4} &7- &a{5} pts\n\n&l&a[CAPTUREZ CETTE ZONE]"
+
+event.hitblock.unit: clics
+event.hitblock.join_msg: '&b[Hit the Block] &eFrappez le bloc de diamant aussi souvent que possible.'
+event.hitblock.actionbar: '&7Temps: &a{0} &8| &7Joueurs: &a{1} &8| &7Coups: &a{2}'
+event.hitblock.result.title: '&9ʜɪᴛ ᴛʜᴇ ʙʟᴏᴄᴋ'
+event.hitblock.result.winner: '&a{0} &fa remporté l''événement avec &a{1} &fpoints.'
+event.hitblock.hologram: "&9ʜɪᴛ ᴛʜᴇ ʙʟᴏᴄᴋ\n\n&a1. &f{0} &7- &a{1} clics\n&a2. &f{2} &7- &a{3} clics\n&a3. &f{4} &7- &a{5} clics\n\n&l&a[FRAPPEZ-MOI]"
+
+event.ffa.unit: kills
+event.ffa.actionbar: '&7Temps: &a{0} &8| &7Joueurs: &a{1} &8| &7Kills: &a{2} &8| &7Morts: &a{3}'
+event.ffa.kill_msg: '&a[FFA] +1 kill. Total: &e{0}'
+event.ffa.result.title: '&cᴇᴠᴇɴᴇᴍᴇɴᴛ ᴛᴇʀᴍɪɴᴇ'
+event.ffa.result.top: '&l&9ᴛᴏᴘ ᴋɪʟʟᴇʀꜱ:'
+event.ffa.sword.winner: '&a{0} &fa remporté le &cSword FFA &favec &a{1} &fkills.'
+event.ffa.crystal.winner: '&a{0} &fa remporté le &5Crystal FFA &favec &a{1} &fkills.'
+
+scheduler.auto_start: '&6[Scheduler] &eL''événement &b{0} &ea démarré automatiquement.'
+scheduler.scheduled: '&6[Scheduler] &eÉvénement &b{0} &eplanifié toutes les &a{1}s.'
+
+cmd.no_permission: '&cVous n''avez pas la permission.'
+cmd.event_not_found: '&cÉvénement introuvable : {0}'
+cmd.not_in_event: '&cVous ne participez à aucun événement.'
+cmd.event_started: '&aÉvénement démarré : {0}'
+cmd.event_start_fail: '&cÉvénement introuvable ou déjà en cours : {0}'
+cmd.event_stopped: '&cÉvénement arrêté : {0}'
+cmd.event_stop_fail: '&cÉvénement introuvable ou non actif : {0}'
+cmd.event_deleted: '&c[Admin] Événement supprimé : {0}'
+cmd.event_created: '&aÉvénement créé et sauvegardé.'
+cmd.event_create_fail: '&cErreur lors de la création de l''événement.'
+cmd.creation_cancelled: '&cCréation annulée.'
+cmd.reloaded: '&aConfiguration rechargée.'
+cmd.scheduled: '&a[Scheduler] Événement {0} planifié toutes les {1}s.'
+cmd.unscheduled: '&e[Scheduler] Planification annulée pour : {0}'
+cmd.not_scheduled: '&cAucune planification trouvée pour : {0}'
+cmd.pos1_set: '&aPos1 définie : {0}'
+cmd.pos2_set: '&aPos2 définie : {0}'
+cmd.id_set: '&aID défini : {0}'

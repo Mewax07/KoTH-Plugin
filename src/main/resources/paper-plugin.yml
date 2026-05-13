@@ -1,0 +1,13 @@
+name: EventSMPPlugin
+description: Plugin d'events pour serveur SMP
+version: '${version}'
+main: org.mewaxdev.eventsmp.EventSMPPlugin
+api-version: '1.21'
+load: POSTWORLD
+authors: [ Mewax07 ]
+folia-supported: true
+commands:
+  event:
+    description: Gestion des events
+    usage: /event
+    permission: eventsmp.admin

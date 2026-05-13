@@ -1,0 +1,55 @@
+event.announcement: "&9ᴇᴠᴇɴᴛ ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ\\n  &fEvent: &e{0}\\n  &fPlayers: &d{1}/{2}"
+event.join.button: '[JOIN]'
+event.join.not_running: '&c[Event] This event is not running.'
+event.join.full: '&c[Event] The event is full ({0}/{1}).'
+event.join.already: '&c[Event] You are already participating in this event.'
+event.leave: '&7[Event] You left the event.'
+event.player_join: '&6[Event] &b{0} &ejoined &e{1} &7({2}/{3})'
+event.stopped: '&6[Event] &e{0} &cstopped by an admin.'
+event.result.line: '&9{0}. &f{1} &7- &9{2} {3}'
+event.result.top: '&l&9ᴛᴏᴘ 10 ᴘʟᴀʏᴇʀꜱ:'
+
+event.koth.unit: pts
+event.koth.join_msg: '&6[KoTH] &eBe the only one in the zone to score points.'
+event.koth.actionbar: '&7Time: &a{0} &8| &7Players: &a{1} &8| &7Points: &a{2}'
+event.koth.death_penalty: '&c[KoTH] You lose 10 points.'
+event.koth.result.title: '&4ᴋᴏᴛʜ ᴇɴᴅᴇᴅ'
+event.koth.result.winner: '&a{0} &fwon the &4KoTH &fwith &a{1} &fpoints.'
+event.koth.hologram: "&9ᴋᴏᴛʜ\n\n&a1. &f{0} &7- &a{1} pts\n&a2. &f{2} &7- &a{3} pts\n&a3. &f{4} &7- &a{5} pts\n\n&l&a[CAPTURE THIS ZONE]"
+
+event.hitblock.unit: clicks
+event.hitblock.join_msg: '&b[Hit the Block] &eHit the diamond block as often as possible.'
+event.hitblock.actionbar: '&7Time: &a{0} &8| &7Players: &a{1} &8| &7Hits: &a{2}'
+event.hitblock.result.title: '&9ʜɪᴛ ᴛʜᴇ ʙʟᴏᴄᴋ'
+event.hitblock.result.winner: '&a{0} &fwon the event with &a{1} &fpoints.'
+event.hitblock.hologram: "&9ʜɪᴛ ᴛʜᴇ ʙʟᴏᴄᴋ\n\n&a1. &f{0} &7- &a{1} clicks\n&a2. &f{2} &7- &a{3} clicks\n&a3. &f{4} &7- &a{5} clicks\n\n&l&a[HIT ME]"
+
+event.ffa.unit: kills
+event.ffa.actionbar: '&7Time: &a{0} &8| &7Players: &a{1} &8| &7Kills: &a{2} &8| &7Deaths: &a{3}'
+event.ffa.kill_msg: '&a[FFA] +1 kill. Total: &e{0}'
+event.ffa.result.title: '&cᴇᴠᴇɴᴛ ᴇɴᴅᴇᴅ'
+event.ffa.result.top: '&l&9ᴛᴏᴘ ᴋɪʟʟᴇʀꜱ:'
+event.ffa.sword.winner: '&a{0} &fwon the &cSword FFA &fwith &a{1} &fkills.'
+event.ffa.crystal.winner: '&a{0} &fwon the &5Crystal FFA &fwith &a{1} &fkills.'
+
+scheduler.auto_start: '&6[Scheduler] &eEvent &b{0} &estarted automatically.'
+scheduler.scheduled: '&6[Scheduler] &eEvent &b{0} &escheduled every &a{1}s.'
+
+cmd.no_permission: '&cYou do not have permission.'
+cmd.event_not_found: '&cEvent not found: {0}'
+cmd.not_in_event: '&cYou are not in any event.'
+cmd.event_started: '&aEvent started: {0}'
+cmd.event_start_fail: '&cEvent not found or already running: {0}'
+cmd.event_stopped: '&cEvent stopped: {0}'
+cmd.event_stop_fail: '&cEvent not found or not running: {0}'
+cmd.event_deleted: '&c[Admin] Event deleted: {0}'
+cmd.event_created: '&aEvent created and saved.'
+cmd.event_create_fail: '&cError while creating event.'
+cmd.creation_cancelled: '&cCreation cancelled.'
+cmd.reloaded: '&aConfig reloaded.'
+cmd.scheduled: '&a[Scheduler] Event {0} scheduled every {1}s.'
+cmd.unscheduled: '&e[Scheduler] Schedule cancelled for: {0}'
+cmd.not_scheduled: '&cNo schedule found for: {0}'
+cmd.pos1_set: '&aPos1 set: {0}'
+cmd.pos2_set: '&aPos2 set: {0}'
+cmd.id_set: '&aID set: {0}'

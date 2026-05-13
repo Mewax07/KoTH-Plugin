@@ -1,0 +1,60 @@
+events:
+  koth_main:
+    type: KOTH
+    duration: 600
+    zone:
+      min:
+        world: world
+        x: -25.0
+        y: 63.0
+        z: -25.0
+      max:
+        world: world
+        x: 25.0
+        y: 80.0
+        z: 25.0
+
+  hitblock_main:
+    type: HIT_THE_BLOCK
+    duration: 300
+    zone:
+      min:
+        world: world
+        x: 75.0
+        y: 63.0
+        z: -25.0
+      max:
+        world: world
+        x: 125.0
+        y: 80.0
+        z: 25.0
+
+  sword_main:
+    type: SWORD_FFA
+    duration: 600
+    zone:
+      min:
+        world: world
+        x: 175.0
+        y: 63.0
+        z: -25.0
+      max:
+        world: world
+        x: 225.0
+        y: 80.0
+        z: 25.0
+
+  crystal_main:
+    type: CRYSTAL_FFA
+    duration: 600
+    zone:
+      min:
+        world: world
+        x: 275.0
+        y: 63.0
+        z: -25.0
+      max:
+        world: world
+        x: 325.0
+        y: 80.0
+        z: 25.0
